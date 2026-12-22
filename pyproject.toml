@@ -1,0 +1,37 @@
+[project]
+name = "gxy"
+version = "2.0.0.dev0"
+description = "Suivi des 13F-HR des grands fonds (démo personnelle)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "defusedxml>=0.7",
+    "fastapi>=0.115",
+    "pydantic>=2.9",
+    "requests>=2.32",
+    "uvicorn>=0.32",
+    "yfinance>=0.2.50",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.28", "pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+gxy = "gxy.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gxy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

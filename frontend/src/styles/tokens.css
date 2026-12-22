@@ -1,0 +1,46 @@
+/* Jetons de design. Les polices sont celles du système : aucune ressource distante. */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#fbfaf7, #171a1d);
+  --surface-sunken: light-dark(#f2f0ea, #101315);
+  --surface-raised: light-dark(#ffffff, #1f2327);
+  --hover: light-dark(#efede6, #22272c);
+  --ink: light-dark(#1a1e23, #e8e6e1);
+  --ink-muted: light-dark(#5a6068, #a0a6ad);
+  --rule: light-dark(#e2dfd7, #2c3136);
+  --rule-strong: light-dark(#1a1e23, #8b9198);
+  --control-border: light-dark(#8a867d, #6b7279);
+  --axis: light-dark(#b4b0a6, #50575e);
+
+  --accent: light-dark(#1f5fae, #7fb2ec);
+  --accent-ink: light-dark(#ffffff, #10151b);
+  --series-1: light-dark(#1f5fae, #4a8fdc);
+  --series-1-soft: light-dark(#a9c2e0, #2d4a6b);
+  --series-2: light-dark(#c4621a, #c9702c);
+
+  --up: light-dark(#1d6b45, #6fcf97);
+  --down: light-dark(#a8322d, #f08c85);
+  --warn: light-dark(#8a5300, #e8b25a);
+  --warn-bg: light-dark(#fbf1dc, #2b2417);
+
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-display: Charter, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Noto Serif', 'Liberation Serif', Georgia, serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Noto Sans Mono', 'Liberation Mono', monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --radius: 3px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}

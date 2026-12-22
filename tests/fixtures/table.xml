@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns1:informationTable xmlns:ns1="http://www.sec.gov/edgar/document/thirteenf/informationtable">
+  <ns1:infoTable>
+    <ns1:nameOfIssuer>ALPHA INC</ns1:nameOfIssuer>
+    <ns1:titleOfClass>COM</ns1:titleOfClass>
+    <ns1:cusip>000000AA1</ns1:cusip>
+    <ns1:value>1000</ns1:value>
+    <ns1:shrsOrPrnAmt>
+      <ns1:sshPrnamt>20</ns1:sshPrnamt>
+      <ns1:sshPrnamtType>SH</ns1:sshPrnamtType>
+    </ns1:shrsOrPrnAmt>
+  </ns1:infoTable>
+  <ns1:infoTable>
+    <ns1:nameOfIssuer>ALPHA INC</ns1:nameOfIssuer>
+    <ns1:titleOfClass>COM</ns1:titleOfClass>
+    <ns1:cusip>000000aa1</ns1:cusip>
+    <ns1:value>500</ns1:value>
+    <ns1:shrsOrPrnAmt>
+      <ns1:sshPrnamt>10</ns1:sshPrnamt>
+      <ns1:sshPrnamtType>SH</ns1:sshPrnamtType>
+    </ns1:shrsOrPrnAmt>
+  </ns1:infoTable>
+  <ns1:infoTable>
+    <ns1:nameOfIssuer>ALPHA INC</ns1:nameOfIssuer>
+    <ns1:titleOfClass>COM</ns1:titleOfClass>
+    <ns1:cusip>000000AA1</ns1:cusip>
+    <ns1:value>300</ns1:value>
+    <ns1:shrsOrPrnAmt>
+      <ns1:sshPrnamt>100</ns1:sshPrnamt>
+      <ns1:sshPrnamtType>SH</ns1:sshPrnamtType>
+    </ns1:shrsOrPrnAmt>
+    <ns1:putCall>Call</ns1:putCall>
+  </ns1:infoTable>
+  <ns1:infoTable>
+    <ns1:nameOfIssuer>ALPHA INC</ns1:nameOfIssuer>
+    <ns1:titleOfClass>COM</ns1:titleOfClass>
+    <ns1:cusip>000000AA1</ns1:cusip>
+    <ns1:value>200</ns1:value>
+    <ns1:shrsOrPrnAmt>
+      <ns1:sshPrnamt>100</ns1:sshPrnamt>
+      <ns1:sshPrnamtType>SH</ns1:sshPrnamtType>
+    </ns1:shrsOrPrnAmt>
+    <ns1:putCall>Put</ns1:putCall>
+  </ns1:infoTable>
+  <ns1:infoTable>
+    <ns1:nameOfIssuer>BETA CORP</ns1:nameOfIssuer>
+    <ns1:titleOfClass>NOTE</ns1:titleOfClass>
+    <ns1:cusip>000000BB2</ns1:cusip>
+    <ns1:value>350</ns1:value>
+    <ns1:shrsOrPrnAmt>
+      <ns1:sshPrnamt>300</ns1:sshPrnamt>
+      <ns1:sshPrnamtType>PRN</ns1:sshPrnamtType>
+    </ns1:shrsOrPrnAmt>
+  </ns1:infoTable>
+</ns1:informationTable>
