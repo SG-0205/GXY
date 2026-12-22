@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <headerData>
+    <submissionType>13F-HR</submissionType>
+    <filerInfo>
+      <filer><credentials><cik>0000000042</cik></credentials></filer>
+      <periodOfReport>03-31-2024</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>03-31-2024</reportCalendarOrQuarter>
+      <isAmendment>false</isAmendment>
+      <filingManager><name>DEMO CAPITAL</name></filingManager>
+    </coverPage>
+    <summaryPage>
+      <tableEntryTotal>5</tableEntryTotal>
+      <tableValueTotal>2350</tableValueTotal>
+    </summaryPage>
+  </formData>
+</edgarSubmission>
